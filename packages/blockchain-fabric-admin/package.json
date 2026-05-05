@@ -27,7 +27,7 @@
         "deep-equal": "2.0.3",
         "fabric-ca-client": "2.2.11",
         "fabric-common": "2.2.11",
-        "fabric-network": "2.2.11",
+        "fabric-network": "2.2.20",
         "fabric-protos": "2.2.11",
         "fs-extra": "^8.1.0",
         "ignore-walk": "^3.0.0",
